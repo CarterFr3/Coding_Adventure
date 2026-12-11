@@ -32,4 +32,12 @@ print(popular_creators(creator_data))
 # Botting function - if a creator has more than 100 views
 #   it will then be evaluated for view botting which if likes is less than x percent of value of views
 
-
+def avergage_likes(creator_data):
+    avergage = sum(creator_data["likes"]) / len(sum(creator_data["likes"]))
+    for creator in creator_data:
+        # set a cap for average likes. If a creator has over 2 instances, average likes. Else. print likes
+        if len(creator["channelUsername"]) < 2:
+            return creator_data["likes"]
+    return avergage
+# Getting TypeError: list indices must be integers or slices, not str. 
+print(avergage_likes(creator_data))
