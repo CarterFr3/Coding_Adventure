@@ -15,6 +15,12 @@ def sort_by_age(inputs: list[dict]) -> list[dict]:
     # Read the inputs and sort them in ascending order by age
     # This problem should only require for loops, if statements, and variables
 
+    ### Your code here
+
+
+
+    ### End of your code
+
     return outputs
 
 expected_ids = [5, 2, 1, 4, 3, 6]  # Expected order of IDs after sorting by age
