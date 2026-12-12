@@ -9,6 +9,9 @@ numbers = [3, 8, 5, 12, 7, 6]
 
 def is_even(n: int) -> bool:
     ### Your code here
+    print(f"Inside is_even {n}")
+    if n % 2 == 0:
+        return True
 
 
 
@@ -27,6 +30,9 @@ def count_evens(numbers: list[int]) -> int:
     count = 0
 
     ### Your code here
+    for num in numbers:
+        if is_even(num):
+            count += 1
 
 
 
