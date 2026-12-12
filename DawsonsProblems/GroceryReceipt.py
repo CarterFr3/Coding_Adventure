@@ -14,6 +14,9 @@ def total_cost(cart: list[dict]) -> int:
     # This problem should only require a for loop and variables
 
     ### Your code here
+    for item in cart:
+        total += item["price"] * item["quantity"]
+        
 
 
 

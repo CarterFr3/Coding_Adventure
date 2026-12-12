@@ -9,6 +9,9 @@ def find_biggest(numbers: list[int]) -> int:
     # Try not to use max() - use a for loop, an if statement, and a variable
 
     ### Your code here
+    for largest in numbers:
+        if largest > biggest:
+            biggest = largest
 
 
 
