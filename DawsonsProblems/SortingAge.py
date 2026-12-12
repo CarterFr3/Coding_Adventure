@@ -8,7 +8,6 @@ inputs = [
     {"id": 6, "name": "Charlie", "age": 60},
 ]
 
-
 def sort_by_age(inputs: list[dict]) -> list[dict]:
     outputs = []
 
@@ -16,7 +15,15 @@ def sort_by_age(inputs: list[dict]) -> list[dict]:
     # This problem should only require for loops, if statements, and variables
 
     ### Your code here
-
+    for _ in range(len(inputs)):
+        smallest = None
+        for person in inputs:
+            if person in outputs:
+                continue
+            if smallest is None or person["age"] < smallest["age"]:
+                smallest = person
+        outputs.append(smallest)
+        print(outputs)
 
 
     ### End of your code
@@ -30,3 +37,5 @@ for i, output in enumerate(outputs):
     assert output["id"] == expected_ids[i], f"Expected ID {expected_ids[i]}, but got {output['id']}"
 
 print("All tests passed!")
+
+
