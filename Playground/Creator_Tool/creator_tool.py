@@ -25,6 +25,8 @@ def popular_creators(creator_data):
     return result
     
 print(popular_creators(creator_data))
+
+
   
 
 # average likes/views - sum of x /  len of x
