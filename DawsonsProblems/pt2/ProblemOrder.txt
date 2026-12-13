@@ -1,0 +1,8 @@
+Suggested order, easiest to hardest:
+
+1. AnimalSounds.py
+2. AddThemUp.py
+3. DoubleNumbers.py
+4. PrintTheGrid.py
+5. AddTheGrid.py
+
