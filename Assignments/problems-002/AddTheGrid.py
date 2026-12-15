@@ -25,7 +25,7 @@ def add_the_rows(grid: list[list[int]]) -> list[int]:
         for num in row: # Go through each number in the current row
             total += num # 0 gets replaces in this case by 1, then when 2 comes through, 1 + 2 is added and the output from that is now the new total. 
         row_totals.append(total) # When all the items in each of the rows gets added, it then loops through again and inputs the final total in each row into the empty list
-    print(row_totals)
+    
     
 
 
