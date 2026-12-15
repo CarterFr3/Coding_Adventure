@@ -11,7 +11,10 @@ def double_numbers(numbers: list[int]) -> list[int]:
     # Hint: doubled.append(6) puts a 6 at the end of the list
 
     ### Your code here
-
+    for num in numbers:
+        double = 2 # Making a variable of the doubled value
+        output = num * double # Making an output variable 
+        doubled.append(output) # Append to the empty list
 
 
     ### End of your code
