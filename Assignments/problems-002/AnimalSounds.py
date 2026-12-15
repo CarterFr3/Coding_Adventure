@@ -12,6 +12,15 @@ def animal_sound(animal: str) -> str:
     # Hint: use == to check if two strings are the same
 
     ### Your code here
+    if animal == "dog": # If animal is == to dog
+        sound = "woof" # Replace sound with woof
+    elif animal == "cat": # If animal is == to cat
+        sound = "meow" # Replace sound with meow
+    elif animal == "cow": # If animal is == to cow
+        sound = "moo" # Replace sound with moo
+    else:
+        sound = sound # return sound (could be a better way to do this but idk)
+    
 
 
 
