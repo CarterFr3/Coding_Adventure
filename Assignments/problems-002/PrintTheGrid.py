@@ -19,6 +19,10 @@ def print_the_grid(grid: list[list[int]]) -> None:
     # Hint: print() with nothing inside moves to the next line
 
     ### Your code here
+    for list in grid: # Reiterates the rows
+        for nums in list: # Looks as the values in the rows within the grid
+            print(nums, end=" ") # Prints each row and uses end= as a new line
+        print() # Works in conjunction with end=" " to print a new line
 
 
 
