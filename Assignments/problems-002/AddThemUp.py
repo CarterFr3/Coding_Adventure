@@ -12,8 +12,9 @@ def add_them_up(numbers: list[int]) -> int:
     # Hint: put print(total) inside your loop to watch it grow
 
     ### Your code here
-
-
+    for row in numbers: # Loop through the numbers in the row
+        total += row # 0 gets replaces in this case by 1, then when 2 comes through, 1 + 2 is added and the output from that is now the new total. 
+        print(total) # Prints the sum of each number so it grows
 
     ### End of your code
 
