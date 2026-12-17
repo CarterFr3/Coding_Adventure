@@ -22,7 +22,7 @@ def greet(name: str, greeting: str = "Hello") -> str: # Added hello to the param
     return f"{greeting}, {name}" # Returns the gretting which is set to "Hello, and name being "Carter", as testing in the asserts
 
     ### End of your code
-    return ""
+    return "gr" # Added gr for a placeholder as greet
 
 
 assert greet("Carter") == "Hello, Carter", f"Expected 'Hello, Carter', but got {greet('Carter')!r}"
