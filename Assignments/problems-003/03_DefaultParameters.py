@@ -17,8 +17,9 @@
 # Hint: give the greeting parameter a default value of "Hello"
 # Hint: you need to change the def line itself, not just the inside
 
-def greet(name: str, greeting: str) -> str:
+def greet(name: str, greeting: str = "Hello") -> str: # Added hello to the parameter
     ### Your code here
+
 
 
 
