@@ -26,9 +26,13 @@
 # Bonus: add type hints like the other problems have, e.g. (number: int, ...) -> int
 
 ### Your code here
+def add_or_subtract_one(number: int, should_add: bool):
+    if should_add == True:
+        return number + 1
+    else:
+        return number -1
 
-
-
+print(add_or_subtract_one)
 ### End of your code
 
 
