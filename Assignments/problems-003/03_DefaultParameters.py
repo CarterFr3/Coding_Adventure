@@ -19,9 +19,7 @@
 
 def greet(name: str, greeting: str = "Hello") -> str: # Added hello to the parameter
     ### Your code here
-
-
-
+    return f"{greeting}, {name}" # Returns the gretting which is set to "Hello, and name being "Carter", as testing in the asserts
 
     ### End of your code
     return ""
