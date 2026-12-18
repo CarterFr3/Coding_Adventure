@@ -29,15 +29,15 @@ def shout(word: str) -> str: # Just a word so string
     return word.upper()
 
 
-def double(n: str = "ha") -> str: # int times and int will return an int
+def double(n: int) -> int: # int times and int will return an int
     return n * 2
 
 
-def is_adult(age: int) -> int: # age is solid number so int
+def is_adult(age: int) -> bool: # age is solid number so int
     return age >= 18
 
 
-def average(numbers: list[int]) -> int: # picked list because it ended with an s so I would assume there is a list of numbers
+def average(numbers: list[int]) -> float: # picked list because it ended with an s so I would assume there is a list of numbers. ## Was actually a float for a return due to the equation
     return sum(numbers) / len(numbers)
 
 
@@ -45,14 +45,14 @@ def describe_pet(name: str, age: int) -> str: # Not confident
     return f"{name} is {age} years old"
 
 
-def count_letters(words: list[str]) -> dict[int]: # Not confident
+def count_letters(words: list[str]) -> dict[str, int]: # Not confident ## Didnt read the hint for dict from before. Whoops
     counts = {}
     for word in words:
         counts[word] = len(word)
     return counts
 
 
-def print_menu(menu: list[str]): # No return function so I assume no type hint
+def print_menu(menu: dict[str, int]) -> None: # No return function so I assume no type hint
     for item in menu:
         print(item, "costs", menu[item])
 
@@ -69,10 +69,10 @@ def print_menu(menu: list[str]): # No return function so I assume no type hint
 #
 # Question: Did Python stop you in that last question? What does that tell you about what type hints do
 # (and don't do)?
-# > 
+# > Assertion Error is what it gave me
 #
 # Question: Why is it still worth writing type hints if Python doesn't check them?
-# >
+# > To help when someone that reads your codes to know what the inputs are going to be and what the return might be if there is a return
 
 
 # The tests below read the type hints you wrote. You don't need to understand how __annotations__ works,
