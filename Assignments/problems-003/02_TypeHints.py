@@ -25,34 +25,34 @@
 
 ### Your code here
 
-def shout(word):
+def shout(word: str) -> str: # Just a word so string
     return word.upper()
 
 
-def double(n):
+def double(n: str = "ha") -> str: # int times and int will return an int
     return n * 2
 
 
-def is_adult(age):
+def is_adult(age: int) -> int: # age is solid number so int
     return age >= 18
 
 
-def average(numbers):
+def average(numbers: list[int]) -> int: # picked list because it ended with an s so I would assume there is a list of numbers
     return sum(numbers) / len(numbers)
 
 
-def describe_pet(name, age):
+def describe_pet(name: str, age: int) -> str: # Not confident 
     return f"{name} is {age} years old"
 
 
-def count_letters(words):
+def count_letters(words: list[str]) -> dict[int]: # Not confident
     counts = {}
     for word in words:
         counts[word] = len(word)
     return counts
 
 
-def print_menu(menu):
+def print_menu(menu: list[str]): # No return function so I assume no type hint
     for item in menu:
         print(item, "costs", menu[item])
 
@@ -62,14 +62,14 @@ def print_menu(menu):
 # Step 2: Answer these in your own words. Predict BEFORE you run anything.
 #
 # Question: print_menu never says "return". What type did you give it, and why?
-# >
+# > I didn't give it anything
 #
 # Question: double is meant for ints. What do you think double("ha") gives back? Try it with a print.
-# >
+# > Would return a string so str
 #
 # Question: Did Python stop you in that last question? What does that tell you about what type hints do
 # (and don't do)?
-# >
+# > 
 #
 # Question: Why is it still worth writing type hints if Python doesn't check them?
 # >
