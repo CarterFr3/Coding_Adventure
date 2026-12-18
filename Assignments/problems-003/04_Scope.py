@@ -11,10 +11,10 @@ def make_secret() -> None:
 
 
 make_secret()
-# print(secret)   <-- Remove the # at the start of this line and run it. What error do you get?
+# print(secret)   # <--  the # at the start of this line and run it. What error do you get?
 
 # Your prediction / what actually happened:
-# >
+# > Prediction was that it would not say it is not defined / Not defined
 
 
 # Step 2: Fix make_secret so the 42 can be used outside the function
@@ -23,6 +23,8 @@ make_secret()
 def make_secret_fixed() -> int:
     ### Your code here
     secret = 42
+    return secret
+    
 
 
 
@@ -40,6 +42,7 @@ def add_one(count: int) -> int:
     count = count + 1
     print("inside the function, count is", count)
     return count
+    
 
 
 count = 0
@@ -47,10 +50,10 @@ add_one(count)
 print("outside the function, count is", count)
 
 # Your prediction:
-# >
+# > Not really sure
 # Why are they different? (Hint: the count inside the function is a brand new variable that just
 # happens to have the same name. Changing it doesn't change the one outside.)
-# >
+# > 
 
 
 # Step 4: Change ONE line in this function so that score ends up as 15
@@ -61,6 +64,8 @@ def play_round(score: int) -> int:
 
     ### Your code here
     add_points(score, points)
+    score = score + 5 # I guess it works
+ 
 
 
 
