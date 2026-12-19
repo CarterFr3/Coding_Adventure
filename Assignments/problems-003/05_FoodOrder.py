@@ -17,9 +17,11 @@ order = ["burger", "fries", "soda", "fries"]
 
 def price_of(item: str, menu: dict[str, int]) -> int:
     ### Your code here
+    
+
     if item in menu:
-        return menu["burger"] # When calling a dict, you need to call it by its key, in this case, 8 has a key of burger. 
-    print(menu) # for vis on what the menu is showing
+        return menu[item]
+ 
 
 
 
@@ -39,8 +41,9 @@ def subtotal(order: list[str], menu: dict[str, int]) -> int:
     total = 0
 
     ### Your code here
-
-
+    for item in order:
+        total += price_of(item, menu)
+    print(total)
 
     ### End of your code
 
