@@ -20,7 +20,7 @@ def price_of(item: str, menu: dict[str, int]) -> int:
     
 
     if item in menu:
-        return menu[item]
+        return menu[item] # On first commit, I had burger hard coded so when returning in subtotal, it was taking the value of burger "8" and applying it to all times, hence giving me 32 every time
  
 
 
@@ -61,6 +61,10 @@ print("subtotal passed all tests!")
 
 def add_tax(amount: float, tax_rate: float = 0.10) -> float:
     ### Your code here
+    tip_amount = amount * (tax_rate / 1) # The same solution as problem 3
+    total = amount + tip_amount
+    return total
+    
 
 
 
@@ -79,7 +83,9 @@ print("add_tax passed all tests!")
 
 def order_total(order: list[str], menu: dict[str, int]) -> float:
     ### Your code here
-
+    amount = subtotal(order, menu) # calling in the subtotal function and setting it to a variable
+    return add_tax(amount) 
+ 
 
 
     ### End of your code
