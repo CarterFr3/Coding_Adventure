@@ -17,6 +17,9 @@ order = ["burger", "fries", "soda", "fries"]
 
 def price_of(item: str, menu: dict[str, int]) -> int:
     ### Your code here
+    if item in menu:
+        return menu["burger"] # When calling a dict, you need to call it by its key, in this case, 8 has a key of burger. 
+    print(menu) # for vis on what the menu is showing
 
 
 
