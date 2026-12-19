@@ -17,13 +17,12 @@
 # Hint: give the greeting parameter a default value of "Hello"
 # Hint: you need to change the def line itself, not just the inside
 
-def greet(name: str, greeting: str) -> str:
+def greet(name: str, greeting: str = "Hello") -> str: # Added hello to the parameter
     ### Your code here
-
-
+    return f"{greeting}, {name}" # Returns the gretting which is set to "Hello, and name being "Carter", as testing in the asserts
 
     ### End of your code
-    return ""
+    return "gr" # Added gr for a placeholder as greet
 
 
 assert greet("Carter") == "Hello, Carter", f"Expected 'Hello, Carter', but got {greet('Carter')!r}"
@@ -42,12 +41,15 @@ print("greet passed all tests!")
 
 def price_with_tip(price: float, tip: float = 0.20) -> float:
     ### Your code here
+    tip_amount = price * (tip / 1) # started with 100, didnt work, went down in the number to divide by and I guess 1 was the correct one. 
+    total = price + tip_amount
+    return total
 
 
 
     ### End of your code
     return 0.0
-
+print(price_with_tip(price = 50, tip = 0.20))
 
 assert price_with_tip(50) == 60.0, f"Expected 60.0, but got {price_with_tip(50)}"
 assert price_with_tip(50, 0.10) == 55.0, f"Expected 55.0, but got {price_with_tip(50, 0.10)}"
