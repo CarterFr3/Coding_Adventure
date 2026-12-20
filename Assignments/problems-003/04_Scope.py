@@ -64,7 +64,7 @@ def play_round(score: int) -> int:
 
     ### Your code here
     add_points(score, points)
-    score = score + 5 # I guess it works
+    score = add_points(score, points) # I guess it works
  
 
 
