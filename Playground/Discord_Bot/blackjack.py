@@ -30,5 +30,22 @@ dealer_hand.append(deal_card(deck))  #          vvvvvvvvvvvv
 player_hand.append(deal_card(deck))
 dealer_hand.append(deal_card(deck))
 # Displays a list of for both player and dealer
-print(player_hand, dealer_hand, len(deck)) # Shows the cards for both dealer and player and how many are left. Will have it so once there is no more cards left, it will need to reshuffle
+print(player_hand, dealer_hand) # Shows the cards for both dealer and player
+
+def hand_value_player(hand: dict[str, int]) -> int:
+    player_total = 0
+
+    for card in hand:
+        player_total += deck_value[card] 
+    return player_total   
+
+def hand_value_dealer(hand: dict[str, int]) -> int:
+    dealer_total = 0
+    for card in hand:
+        dealer_total += deck_value[card]
+    return dealer_total  
+
+
+print(hand_value_player(player_hand))
+print(hand_value_dealer(dealer_hand))
 
